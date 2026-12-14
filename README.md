@@ -47,3 +47,16 @@ SR University
 
 ## Skills Demonstrated
 AWS S3, Cloud Storage, Cloud Security, Server-Side Encryption, Access Management, Technical Documentation.
+## Project Screenshots
+
+### 1. S3 Bucket Overview
+![S3 Bucket](screenshots/2026/Screenshot%202026-12-14%20150019.png)
+
+### 2. File Upload
+![File Upload](screenshots/2026/Screenshot%202026-12-14%20150002.png)
+
+### 3. Bucket Permissions
+![Bucket Permissions](screenshots/2026/Screenshot%202026-12-14%20150234.png)
+
+### 4. Server-Side Encryption
+![SSE-S3 Encryption](screenshots/2026/Screenshot%202026-12-14%20150127.png)
